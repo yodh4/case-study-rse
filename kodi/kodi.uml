@@ -33,6 +33,10 @@
             <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_4oC3cEhhEfGUid9W3iFZog" value="1"/>
           </ownedAttribute>
           <interfaceRealization xmi:id="_MUIEgEg2EfGUid9W3iFZog" client="_pWi8wEg0EfGUid9W3iFZog" supplier="_jASv4Eg1EfGUid9W3iFZog" contract="_jASv4Eg1EfGUid9W3iFZog"/>
+          <ownedOperation xmi:id="_EWhwcEhlEfGUid9W3iFZog" name="hitungSaldoSimpanan">
+            <ownedParameter xmi:id="_IY-5QEhlEfGUid9W3iFZog" name="" type="_xhSUIEg1EfGUid9W3iFZog" direction="return"/>
+          </ownedOperation>
+          <ownedOperation xmi:id="_Er7YsEhlEfGUid9W3iFZog" name="createSimpanan"/>
         </packagedElement>
         <packagedElement xsi:type="uml:Interface" xmi:id="_jASv4Eg1EfGUid9W3iFZog" name="Anggota"/>
         <profileApplication xmi:id="_obfCsEg0EfGUid9W3iFZog">
@@ -280,7 +284,7 @@
             <ownedParameter xmi:id="_6O068EhUEfGUid9W3iFZog" name="nominal" type="_xhSUIEg1EfGUid9W3iFZog"/>
             <ownedParameter xmi:id="_6ff0MEhUEfGUid9W3iFZog" name="" type="_xhSUIEg1EfGUid9W3iFZog" direction="return"/>
           </ownedOperation>
-          <ownedOperation xmi:id="_2VbAcEhUEfGUid9W3iFZog" name="tambahPersenan">
+          <ownedOperation xmi:id="_2VbAcEhUEfGUid9W3iFZog" name="tambahSetoran">
             <ownedParameter xmi:id="_BilccEhVEfGUid9W3iFZog" name="nominal" type="_xhSUIEg1EfGUid9W3iFZog"/>
             <ownedParameter xmi:id="_B1zTYEhVEfGUid9W3iFZog" name="" type="_xhSUIEg1EfGUid9W3iFZog" direction="return"/>
           </ownedOperation>
@@ -502,7 +506,7 @@
           <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
         </profileApplication>
       </packagedElement>
-      <packagedElement xsi:type="uml:Package" xmi:id="_UTyKQEhYEfGUid9W3iFZog" name="DTransaksiKeungan">
+      <packagedElement xsi:type="uml:Package" xmi:id="_UTyKQEhYEfGUid9W3iFZog" name="DTransaksiKeuangan">
         <packagedElement xsi:type="uml:Class" xmi:id="_W4osoEhYEfGUid9W3iFZog" name="TransaksiImpl">
           <ownedAttribute xmi:id="_Z3EMoEhYEfGUid9W3iFZog" name="waktuTransaksi" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
             <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_Z3EMoUhYEfGUid9W3iFZog" value="1"/>
@@ -896,7 +900,7 @@
             <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_FoSXcUheEfGUid9W3iFZog" value="1"/>
             <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_FoSXckheEfGUid9W3iFZog" value="1"/>
           </ownedAttribute>
-          <ownedAttribute xmi:id="_F7b88EheEfGUid9W3iFZog" name="jumlahKaryawan" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+          <ownedAttribute xmi:id="_F7b88EheEfGUid9W3iFZog" name="jumlahkaryawan" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
             <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_F7b88UheEfGUid9W3iFZog" value="1"/>
             <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_F7b88kheEfGUid9W3iFZog" value="1"/>
           </ownedAttribute>
@@ -1090,4 +1094,6 @@
   <umlvmprofile:modifies xmi:id="_XTW4wEhjEfGUid9W3iFZog" base_Association="_W06pQEhjEfGUid9W3iFZog"/>
   <umlvmprofile:pk xmi:id="_unkmIEhjEfGUid9W3iFZog" base_Property="_z9d9gEhHEfGUid9W3iFZog"/>
   <umlvmprofile:pk xmi:id="_EEkTMEhkEfGUid9W3iFZog" base_Property="_hG0CwEhWEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_qgcGwEhlEfGUid9W3iFZog" base_Property="_aFCUAEhUEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_q4vSAEhlEfGUid9W3iFZog" base_Property="_bDxNIEhUEfGUid9W3iFZog"/>
 </xmi:XMI>
