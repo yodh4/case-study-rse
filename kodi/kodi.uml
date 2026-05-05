@@ -622,6 +622,298 @@
           <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
         </profileApplication>
       </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_1ErikEhaEfGUid9W3iFZog" name="DTransferBank">
+        <packagedElement xsi:type="uml:Class" xmi:id="_49BtIEhaEfGUid9W3iFZog" name="MetodeTransaksiImpl">
+          <ownedAttribute xmi:id="_7z2JQEhaEfGUid9W3iFZog" name="namaBank" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_7z2JQUhaEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_7z2JQkhaEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_8FxmwEhaEfGUid9W3iFZog" name="noRekening" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_8FxmwUhaEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_8FxmwkhaEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_8YfHYEhaEfGUid9W3iFZog" name="namaPemilikRekening" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_8Yg8kEhaEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_8Yg8kUhaEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_3wFjcUhbEfGUid9W3iFZog" name="metodetransaksiimpl" type="_Ek0sIEhaEfGUid9W3iFZog" association="_3wFjcEhbEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_3wFjckhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_3wFjc0hbEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Association" xmi:id="_3wFjcEhbEfGUid9W3iFZog" memberEnd="_3wFjcUhbEfGUid9W3iFZog _3wFjdEhbEfGUid9W3iFZog">
+          <ownedEnd xmi:id="_3wFjdEhbEfGUid9W3iFZog" name="metodetransaksiimpl" type="_49BtIEhaEfGUid9W3iFZog" association="_3wFjcEhbEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_3wFjdUhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_3wFjdkhbEfGUid9W3iFZog" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <profileApplication xmi:id="_3v2IUEhaEfGUid9W3iFZog">
+          <eAnnotations xmi:id="_3v2IUUhaEfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_HuA1MEhbEfGUid9W3iFZog" name="DQRIS">
+        <packagedElement xsi:type="uml:Class" xmi:id="_JhgMEEhbEfGUid9W3iFZog" name="MetodeTransaksiImpl">
+          <ownedAttribute xmi:id="_WbrjgEhbEfGUid9W3iFZog" name="urlQRIS" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_WbrjgUhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_WbrjgkhbEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_WwumcEhbEfGUid9W3iFZog" name="idMerchant" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_WwumcUhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_WwumckhbEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_XB09gEhbEfGUid9W3iFZog" name="namaMerchant" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_XB09gUhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_XB09gkhbEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_5BaBYUhbEfGUid9W3iFZog" name="metodetransaksiimpl" type="_Ek0sIEhaEfGUid9W3iFZog" association="_5BaBYEhbEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_5BaBYkhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_5BaBY0hbEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Association" xmi:id="_5BaBYEhbEfGUid9W3iFZog" memberEnd="_5BaBYUhbEfGUid9W3iFZog _5BaBZEhbEfGUid9W3iFZog">
+          <ownedEnd xmi:id="_5BaBZEhbEfGUid9W3iFZog" name="metodetransaksiimpl" type="_JhgMEEhbEfGUid9W3iFZog" association="_5BaBYEhbEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_5BaBZUhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_5BaBZkhbEfGUid9W3iFZog" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <profileApplication xmi:id="_I1Z7EEhbEfGUid9W3iFZog">
+          <eAnnotations xmi:id="_I1Z7EUhbEfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_h_RigEhbEfGUid9W3iFZog" name="DEWallet">
+        <packagedElement xsi:type="uml:Class" xmi:id="_lwwQEEhbEfGUid9W3iFZog" name="MetodeTransaksiImpl">
+          <ownedAttribute xmi:id="_oGPgwEhbEfGUid9W3iFZog" name="penyediaEWallet" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_oGPgwUhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_oGPgwkhbEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_pCCaoEhbEfGUid9W3iFZog" name="noEWallet" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_pCCaoUhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_pCCaokhbEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_pRfL4EhbEfGUid9W3iFZog" name="namaPemilik" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_pRfL4UhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_pRfL4khbEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_6HVusUhbEfGUid9W3iFZog" name="metodetransaksiimpl" type="_Ek0sIEhaEfGUid9W3iFZog" association="_6HVusEhbEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_6HVuskhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_6HVus0hbEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Association" xmi:id="_6HVusEhbEfGUid9W3iFZog" memberEnd="_6HVusUhbEfGUid9W3iFZog _6HVutEhbEfGUid9W3iFZog">
+          <ownedEnd xmi:id="_6HVutEhbEfGUid9W3iFZog" name="metodetransaksiimpl" type="_lwwQEEhbEfGUid9W3iFZog" association="_6HVusEhbEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_6HVutUhbEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_6HVutkhbEfGUid9W3iFZog" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <profileApplication xmi:id="_lF6jUEhbEfGUid9W3iFZog">
+          <eAnnotations xmi:id="_lF6jUUhbEfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_G1XggEhcEfGUid9W3iFZog" name="MInventaris">
+        <packagedElement xsi:type="uml:Class" xmi:id="_KBO_kEhcEfGUid9W3iFZog" name="InventarisImpl">
+          <ownedAttribute xmi:id="_R-NdMEhcEfGUid9W3iFZog" name="idBarang" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_R-NdMUhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_R-NdMkhcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_TGt9YEhcEfGUid9W3iFZog" name="namaBarang" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_TGt9YUhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_TGt9YkhcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_TaoX4EhcEfGUid9W3iFZog" name="kategori" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_TaoX4UhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_TaoX4khcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_Twvx0EhcEfGUid9W3iFZog" name="jumlah" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_Twvx0UhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_Twvx0khcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_UH67sEhcEfGUid9W3iFZog" name="kondisi" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_UH67sUhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_UH67skhcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_UfnqAEhcEfGUid9W3iFZog" name="idUsaha" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_UfnqAUhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_UfnqAkhcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_UzV3QEhcEfGUid9W3iFZog" name="tanggalPerolehan" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_UzV3QUhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_UzV3QkhcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_VG5FYEhcEfGUid9W3iFZog" name="hargaBeli" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_VG5FYUhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_VG5FYkhcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_VcpS8EhcEfGUid9W3iFZog" name="statusBarang" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_VcpS8UhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_VcpS8khcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_VvsKwEhcEfGUid9W3iFZog" name="deskripsi" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_VvsKwUhcEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_VvsKwkhcEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <interfaceRealization xmi:id="_1XmzsEhcEfGUid9W3iFZog" client="_KBO_kEhcEfGUid9W3iFZog" supplier="_zeqVEEhcEfGUid9W3iFZog" contract="_zeqVEEhcEfGUid9W3iFZog"/>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Interface" xmi:id="_zeqVEEhcEfGUid9W3iFZog" name="Inventaris"/>
+        <profileApplication xmi:id="_JP0wwEhcEfGUid9W3iFZog">
+          <eAnnotations xmi:id="_JP0wwUhcEfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_4na-oEhcEfGUid9W3iFZog" name="DExternal">
+        <packagedElement xsi:type="uml:Class" xmi:id="_815xQEhcEfGUid9W3iFZog" name="InventarisImpl">
+          <ownedAttribute xmi:id="_B5r0MEhdEfGUid9W3iFZog" name="hargaBeli" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_B5r0MUhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_B5r0MkhdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_CSNB4EhdEfGUid9W3iFZog" name="hargaJual" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_CSNB4UhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_CSNB4khdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_Cm3DQEhdEfGUid9W3iFZog" name="supplier" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_Cm3DQUhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_Cm3DQkhdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_SSwUYUhdEfGUid9W3iFZog" name="inventarisimpl" type="_KBO_kEhcEfGUid9W3iFZog" association="_SSwUYEhdEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_SSwUYkhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_SSwUY0hdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Association" xmi:id="_SSwUYEhdEfGUid9W3iFZog" memberEnd="_SSwUYUhdEfGUid9W3iFZog _SSwUZEhdEfGUid9W3iFZog">
+          <ownedEnd xmi:id="_SSwUZEhdEfGUid9W3iFZog" name="inventarisimpl" type="_815xQEhcEfGUid9W3iFZog" association="_SSwUYEhdEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_SSwUZUhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_SSwUZkhdEfGUid9W3iFZog" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <profileApplication xmi:id="_8ANfYEhcEfGUid9W3iFZog">
+          <eAnnotations xmi:id="_8ANfYUhcEfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_6A4E4EhcEfGUid9W3iFZog" name="DInternal">
+        <packagedElement xsi:type="uml:Class" xmi:id="_-eJhcEhcEfGUid9W3iFZog" name="InventarisImpl">
+          <ownedAttribute xmi:id="_LMyXQEhdEfGUid9W3iFZog" name="umurEkonomis" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_LMyXQUhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_LMyXQkhdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_T2di0UhdEfGUid9W3iFZog" name="inventarisimpl" type="_KBO_kEhcEfGUid9W3iFZog" association="_T2di0EhdEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_T2di0khdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_T2di00hdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Association" xmi:id="_T2di0EhdEfGUid9W3iFZog" memberEnd="_T2di0UhdEfGUid9W3iFZog _T2di1EhdEfGUid9W3iFZog">
+          <ownedEnd xmi:id="_T2di1EhdEfGUid9W3iFZog" name="inventarisimpl" type="_-eJhcEhcEfGUid9W3iFZog" association="_T2di0EhdEfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_T2di1UhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_T2di1khdEfGUid9W3iFZog" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <profileApplication xmi:id="_7qrUQEhcEfGUid9W3iFZog">
+          <eAnnotations xmi:id="_7qrUQUhcEfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_bcCNEEhdEfGUid9W3iFZog" name="MChartOfAccount">
+        <packagedElement xsi:type="uml:Class" xmi:id="_f2niAEhdEfGUid9W3iFZog" name="ChartOfAccountImpl">
+          <ownedAttribute xmi:id="_ivM4sEhdEfGUid9W3iFZog" name="idAkun" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_ivM4sUhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_ivM4skhdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_jkzD8EhdEfGUid9W3iFZog" name="tipeAkun" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_jkzD8UhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_jkzD8khdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_j6520EhdEfGUid9W3iFZog" name="namaAkun" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_j6520UhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_j6520khdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_kQ-0gEhdEfGUid9W3iFZog" name="saldoAkun" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_kQ-0gUhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_kQ-0gkhdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_klY-QEhdEfGUid9W3iFZog" name="deskripsi" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_klY-QUhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_klY-QkhdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_k6oOcEhdEfGUid9W3iFZog" name="statusAkun" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_k6oOcUhdEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_k6oOckhdEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <interfaceRealization xmi:id="_WXAXgEheEfGUid9W3iFZog" client="_f2niAEhdEfGUid9W3iFZog" supplier="_2zftcEhdEfGUid9W3iFZog" contract="_2zftcEhdEfGUid9W3iFZog"/>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Interface" xmi:id="_2zftcEhdEfGUid9W3iFZog" name="ChartOfAccount"/>
+        <profileApplication xmi:id="_b2t98EhdEfGUid9W3iFZog">
+          <eAnnotations xmi:id="_b2t98UhdEfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_8IqbUEhdEfGUid9W3iFZog" name="MUnitUsaha">
+        <packagedElement xsi:type="uml:Class" xmi:id="__v_uYEhdEfGUid9W3iFZog" name="UnitUsahaImpl">
+          <ownedAttribute xmi:id="_Em5L4EheEfGUid9W3iFZog" name="idUsaha" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_Em5L4UheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_Em5L4kheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_FCOdAEheEfGUid9W3iFZog" name="namaUsaha" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_FCPrIEheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_FCPrIUheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_FWgD4EheEfGUid9W3iFZog" name="tipeUsaha" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_FWgD4UheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_FWgD4kheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_FoSXcEheEfGUid9W3iFZog" name="alamatUsaha" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_FoSXcUheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_FoSXckheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_F7b88EheEfGUid9W3iFZog" name="jumlahKaryawan" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_F7b88UheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_F7b88kheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_GYNYgEheEfGUid9W3iFZog" name="noTelpUsaha" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_GYNYgUheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_GYNYgkheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_GoaXsEheEfGUid9W3iFZog" name="statusUsaha" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_GoaXsUheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_GoaXskheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_G6hbYEheEfGUid9W3iFZog" name="emailUsaha" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_G6hbYUheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_G6hbYkheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_HMWLMEheEfGUid9W3iFZog" name="deskripsiUsaha" visibility="protected" type="_ypqRcEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_HMWLMUheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_HMWLMkheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_HfuaMEheEfGUid9W3iFZog" name="idCOA" visibility="protected" type="_xhSUIEg1EfGUid9W3iFZog">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_HfuaMUheEfGUid9W3iFZog" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_HfuaMkheEfGUid9W3iFZog" value="1"/>
+          </ownedAttribute>
+          <interfaceRealization xmi:id="_VowKYEheEfGUid9W3iFZog" client="__v_uYEhdEfGUid9W3iFZog" supplier="_TubywEheEfGUid9W3iFZog" contract="_TubywEheEfGUid9W3iFZog"/>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Interface" xmi:id="_TubywEheEfGUid9W3iFZog" name="UnitUsaha"/>
+        <profileApplication xmi:id="_YgfMgEheEfGUid9W3iFZog">
+          <eAnnotations xmi:id="_YgfMgUheEfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
       <profileApplication xmi:id="_moI1wEg0EfGUid9W3iFZog">
         <eAnnotations xmi:id="_moKq8Eg0EfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
           <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
@@ -714,4 +1006,37 @@
   <umlvmprofile:modifies xmi:id="_scTM8EhZEfGUid9W3iFZog" base_Association="_r-xjcEhZEfGUid9W3iFZog"/>
   <umlvmprofile:module xmi:id="_CXggAEhaEfGUid9W3iFZog" base_Package="_BcqBUEhaEfGUid9W3iFZog"/>
   <umlvmprofile:pk xmi:id="_WrnSYEhaEfGUid9W3iFZog" base_Property="_MprTYEhaEfGUid9W3iFZog"/>
+  <umlvmprofile:delta xmi:id="_3v2IUkhaEfGUid9W3iFZog" base_Package="_1ErikEhaEfGUid9W3iFZog"/>
+  <umlvmprofile:modifiedClass xmi:id="_6aZDAEhaEfGUid9W3iFZog" base_Class="_49BtIEhaEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_BUyCQEhbEfGUid9W3iFZog" base_Property="_7z2JQEhaEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_C_KgcEhbEfGUid9W3iFZog" base_Property="_8FxmwEhaEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_Ee0VUEhbEfGUid9W3iFZog" base_Property="_8YfHYEhaEfGUid9W3iFZog"/>
+  <umlvmprofile:delta xmi:id="_I1Z7EkhbEfGUid9W3iFZog" base_Package="_HuA1MEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:modifiedClass xmi:id="_KUg9YEhbEfGUid9W3iFZog" base_Class="_JhgMEEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_bsCp4EhbEfGUid9W3iFZog" base_Property="_WbrjgEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_dgqCIEhbEfGUid9W3iFZog" base_Property="_WwumcEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_eThCcEhbEfGUid9W3iFZog" base_Property="_XB09gEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:delta xmi:id="_lF6jUkhbEfGUid9W3iFZog" base_Package="_h_RigEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:modifiedClass xmi:id="_myoj0EhbEfGUid9W3iFZog" base_Class="_lwwQEEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_v1fEYEhbEfGUid9W3iFZog" base_Property="_oGPgwEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_yN8JgEhbEfGUid9W3iFZog" base_Property="_pCCaoEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_zXKbYEhbEfGUid9W3iFZog" base_Property="_pRfL4EhbEfGUid9W3iFZog"/>
+  <umlvmprofile:modifies xmi:id="_4NMWMEhbEfGUid9W3iFZog" base_Association="_3wFjcEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:modifies xmi:id="_5YuVMEhbEfGUid9W3iFZog" base_Association="_5BaBYEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:modifies xmi:id="_6eOksEhbEfGUid9W3iFZog" base_Association="_6HVusEhbEfGUid9W3iFZog"/>
+  <umlvmprofile:module xmi:id="_JP0wwkhcEfGUid9W3iFZog" base_Package="_G1XggEhcEfGUid9W3iFZog"/>
+  <umlvmprofile:pk xmi:id="_ilSkMEhcEfGUid9W3iFZog" base_Property="_R-NdMEhcEfGUid9W3iFZog"/>
+  <umlvmprofile:delta xmi:id="_7qrUQkhcEfGUid9W3iFZog" base_Package="_6A4E4EhcEfGUid9W3iFZog"/>
+  <umlvmprofile:delta xmi:id="_8ANfYkhcEfGUid9W3iFZog" base_Package="_4na-oEhcEfGUid9W3iFZog"/>
+  <umlvmprofile:modifiedClass xmi:id="__gmc8EhcEfGUid9W3iFZog" base_Class="_-eJhcEhcEfGUid9W3iFZog"/>
+  <umlvmprofile:modifiedClass xmi:id="__2iQsEhcEfGUid9W3iFZog" base_Class="_815xQEhcEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_E5udwEhdEfGUid9W3iFZog" base_Property="_B5r0MEhdEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_FqwSEEhdEfGUid9W3iFZog" base_Property="_CSNB4EhdEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_HeXkwEhdEfGUid9W3iFZog" base_Property="_Cm3DQEhdEfGUid9W3iFZog"/>
+  <umlvmprofile:adds xmi:id="_MfmC8EhdEfGUid9W3iFZog" base_Property="_LMyXQEhdEfGUid9W3iFZog"/>
+  <umlvmprofile:modifies xmi:id="_Sw63EEhdEfGUid9W3iFZog" base_Association="_SSwUYEhdEfGUid9W3iFZog"/>
+  <umlvmprofile:modifies xmi:id="_URLv8EhdEfGUid9W3iFZog" base_Association="_T2di0EhdEfGUid9W3iFZog"/>
+  <umlvmprofile:module xmi:id="_b2ulAEhdEfGUid9W3iFZog" base_Package="_bcCNEEhdEfGUid9W3iFZog"/>
+  <umlvmprofile:pk xmi:id="_p5JW4EhdEfGUid9W3iFZog" base_Property="_ivM4sEhdEfGUid9W3iFZog"/>
+  <umlvmprofile:pk xmi:id="_YghBsEheEfGUid9W3iFZog" base_Property="_Em5L4EheEfGUid9W3iFZog"/>
 </xmi:XMI>
