@@ -961,6 +961,7 @@
           <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
         </profileApplication>
       </packagedElement>
+      <packagedElement xsi:type="uml:Class" xmi:id="_CXHBsEj6EfGlJI43_1tAiA" name="Class"/>
       <profileApplication xmi:id="_moI1wEg0EfGUid9W3iFZog">
         <eAnnotations xmi:id="_moKq8Eg0EfGUid9W3iFZog" source="http://www.eclipse.org/uml2/2.0.0/UML">
           <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>

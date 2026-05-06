@@ -1158,4 +1158,9 @@
     <position xmi:id="_IY-5Q0hlEfGUid9W3iFZog"/>
     <size xmi:id="_IY-5REhlEfGUid9W3iFZog" width="60.0" height="45.0"/>
   </elements>
+  <elements xsi:type="notation:Shape" xmi:id="_CXQLoEj6EfGlJI43_1tAiA">
+    <semanticElement xmi:id="_CXQLoUj6EfGlJI43_1tAiA" elementId="_CXHBsEj6EfGlJI43_1tAiA"/>
+    <position xmi:id="_CXQLokj6EfGlJI43_1tAiA" x="905.8892154431728" y="142.54129705780758"/>
+    <size xmi:id="_CXQLo0j6EfGlJI43_1tAiA" width="60.0" height="45.0"/>
+  </elements>
 </unotation:UMLDiagram>

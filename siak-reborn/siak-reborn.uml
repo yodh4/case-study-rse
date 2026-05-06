@@ -1,2 +1,150 @@
 <?xml version="1.0" encoding="ASCII"?>
-<uml:Model xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_dCh4UEgyEfGUK_KClyvFaA"/>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:umlvmprofile="pathmap://UML_PROFILES/uml-vm-profile.profile.uml" xsi:schemaLocation="pathmap://UML_PROFILES/uml-vm-profile.profile.uml pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ">
+  <uml:Model xmi:id="_dCh4UEgyEfGUK_KClyvFaA">
+    <packagedElement xsi:type="uml:Package" xmi:id="_HQAcAUiGEfG-jIrdsZccHQ" name="siakreborn">
+      <packagedElement xsi:type="uml:Package" xmi:id="_yyvv0EiUEfG-jIrdsZccHQ" name="MProgramStudi">
+        <packagedElement xsi:type="uml:Class" xmi:id="_xhyMUEiWEfG-jIrdsZccHQ" name="ProgramStudiImpl">
+          <ownedAttribute xmi:id="_4ivGkEiWEfG-jIrdsZccHQ" name="id" visibility="protected" type="_uAxOkEiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_4ivtoEiWEfG-jIrdsZccHQ" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_4iyw8EiWEfG-jIrdsZccHQ" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_42qIIEiWEfG-jIrdsZccHQ" name="kode" visibility="protected" type="_wWNb8EiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_42qIIUiWEfG-jIrdsZccHQ" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_42qIIkiWEfG-jIrdsZccHQ" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_5IEBMEiWEfG-jIrdsZccHQ" name="noSK" visibility="protected" type="_wWNb8EiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_5IEBMUiWEfG-jIrdsZccHQ" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_5IEBMkiWEfG-jIrdsZccHQ" value="1"/>
+          </ownedAttribute>
+          <interfaceRealization xmi:id="_Ronl4EiXEfG-jIrdsZccHQ" client="_xhyMUEiWEfG-jIrdsZccHQ" supplier="_PFpS0EiXEfG-jIrdsZccHQ" contract="_PFpS0EiXEfG-jIrdsZccHQ"/>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Interface" xmi:id="_PFpS0EiXEfG-jIrdsZccHQ" name="ProgramStudi"/>
+        <profileApplication xmi:id="_GmB3oEiWEfG-jIrdsZccHQ">
+          <eAnnotations xmi:id="_GmGwIEiWEfG-jIrdsZccHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:PrimitiveType" xmi:id="_uAxOkEiUEfG-jIrdsZccHQ" name="UUID"/>
+      <packagedElement xsi:type="uml:DataType" xmi:id="_wWNb8EiUEfG-jIrdsZccHQ" name="String"/>
+      <packagedElement xsi:type="uml:Package" xmi:id="_5soRYEiXEfG-jIrdsZccHQ" name="MMataKuliahPrasyarat">
+        <packagedElement xsi:type="uml:Class" xmi:id="_88rF0EiXEfG-jIrdsZccHQ" name="MataKuliahPrasyaratImpl">
+          <ownedAttribute xmi:id="_A4TN4EiYEfG-jIrdsZccHQ" name="id" visibility="protected" type="_uAxOkEiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_A4TN4UiYEfG-jIrdsZccHQ" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_A4TN4kiYEfG-jIrdsZccHQ" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_BOkY0EiYEfG-jIrdsZccHQ" name="syarat" visibility="protected" type="_wWNb8EiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_BOk_4EiYEfG-jIrdsZccHQ" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_BOk_4UiYEfG-jIrdsZccHQ" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_mV8eoUiZEfGjyOPQTQELCw" name="matakuliahimpl" type="_DOnIgEiZEfG-jIrdsZccHQ" association="_mV8eoEiZEfGjyOPQTQELCw">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_mV8eokiZEfGjyOPQTQELCw"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_mV8eo0iZEfGjyOPQTQELCw" value="*"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_o16hAUiZEfGjyOPQTQELCw" name="matakuliahimpl" type="_DOnIgEiZEfG-jIrdsZccHQ" association="_o16hAEiZEfGjyOPQTQELCw">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_o16hAkiZEfGjyOPQTQELCw" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_o16hA0iZEfGjyOPQTQELCw" value="1"/>
+          </ownedAttribute>
+          <interfaceRealization xmi:id="_OYte4EiYEfG-jIrdsZccHQ" client="_88rF0EiXEfG-jIrdsZccHQ" supplier="_KtmfEEiYEfG-jIrdsZccHQ" contract="_KtmfEEiYEfG-jIrdsZccHQ"/>
+          <ownedOperation xmi:id="_ByXpcEiYEfG-jIrdsZccHQ" name="listSyarat"/>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Interface" xmi:id="_KtmfEEiYEfG-jIrdsZccHQ" name="MataKuliahPrasyarat"/>
+        <packagedElement xsi:type="uml:Association" xmi:id="_mV8eoEiZEfGjyOPQTQELCw" memberEnd="_mV8eoUiZEfGjyOPQTQELCw _mV8epEiZEfGjyOPQTQELCw">
+          <ownedEnd xmi:id="_mV8epEiZEfGjyOPQTQELCw" name="matakuliahprasyaratimpl" type="_88rF0EiXEfG-jIrdsZccHQ" association="_mV8eoEiZEfGjyOPQTQELCw">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_mV8epUiZEfGjyOPQTQELCw" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_mV8epkiZEfGjyOPQTQELCw" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Association" xmi:id="_o16hAEiZEfGjyOPQTQELCw" memberEnd="_o16hAUiZEfGjyOPQTQELCw _o16hBEiZEfGjyOPQTQELCw">
+          <ownedEnd xmi:id="_o16hBEiZEfGjyOPQTQELCw" name="matakuliahprasyaratimpl" type="_88rF0EiXEfG-jIrdsZccHQ" association="_o16hAEiZEfGjyOPQTQELCw">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_o16hBUiZEfGjyOPQTQELCw"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_o16hBkiZEfGjyOPQTQELCw" value="*"/>
+          </ownedEnd>
+        </packagedElement>
+        <profileApplication xmi:id="_6KaZkEiXEfG-jIrdsZccHQ">
+          <eAnnotations xmi:id="_6KaZkUiXEfG-jIrdsZccHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_XvrOQEiYEfG-jIrdsZccHQ" name="DSudahMengambil">
+        <packagedElement xsi:type="uml:Class" xmi:id="_fop8sEiYEfG-jIrdsZccHQ" name="MataKuliahPrasyaratImpl">
+          <ownedAttribute xmi:id="_oOgYMEiYEfG-jIrdsZccHQ" name="matakuliahprasyaratimpl" type="_88rF0EiXEfG-jIrdsZccHQ" association="_oOZDcEiYEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_oOgYMUiYEfG-jIrdsZccHQ"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_oOgYMkiYEfG-jIrdsZccHQ" value="1"/>
+          </ownedAttribute>
+          <ownedOperation xmi:id="_kqDaAEiYEfG-jIrdsZccHQ" name="listSyarat"/>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Association" xmi:id="_oOZDcEiYEfG-jIrdsZccHQ" memberEnd="_oOgYMEiYEfG-jIrdsZccHQ _oOgYM0iYEfG-jIrdsZccHQ">
+          <ownedEnd xmi:id="_oOgYM0iYEfG-jIrdsZccHQ" name="matakuliahprasyaratimpl" type="_fop8sEiYEfG-jIrdsZccHQ" association="_oOZDcEiYEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_oOgYNEiYEfG-jIrdsZccHQ" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_oOgYNUiYEfG-jIrdsZccHQ" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Dependency" xmi:id="_savvIEiYEfG-jIrdsZccHQ" client="_XvrOQEiYEfG-jIrdsZccHQ" supplier="_5soRYEiXEfG-jIrdsZccHQ"/>
+        <profileApplication xmi:id="_YQJeEEiYEfG-jIrdsZccHQ">
+          <eAnnotations xmi:id="_YQKFIEiYEfG-jIrdsZccHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+      <packagedElement xsi:type="uml:Package" xmi:id="_wRQtsEiYEfG-jIrdsZccHQ" name="MMataKuliah">
+        <packagedElement xsi:type="uml:Class" xmi:id="_DOnIgEiZEfG-jIrdsZccHQ" name="MataKuliahImpl">
+          <ownedAttribute xmi:id="_F-f2MEiZEfG-jIrdsZccHQ" name="id" visibility="protected" type="_uAxOkEiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_F-f2MUiZEfG-jIrdsZccHQ" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_F-f2MkiZEfG-jIrdsZccHQ" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_Gb91UEiZEfG-jIrdsZccHQ" name="kode" visibility="protected" type="_wWNb8EiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_Gb-cYEiZEfG-jIrdsZccHQ" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_Gb-cYUiZEfG-jIrdsZccHQ" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_HFghkEiZEfG-jIrdsZccHQ" name="nama" visibility="protected" type="_wWNb8EiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_HFghkUiZEfG-jIrdsZccHQ" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_HFghkkiZEfG-jIrdsZccHQ" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_e27vYEiZEfGjyOPQTQELCw" name="grupmatakuliahimpl" type="_X8jXMEiZEfGjyOPQTQELCw" association="_e24sEEiZEfGjyOPQTQELCw">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_e28WcEiZEfGjyOPQTQELCw"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_e28WcUiZEfGjyOPQTQELCw" value="1"/>
+          </ownedAttribute>
+          <interfaceRealization xmi:id="_T6X7MEiZEfGjyOPQTQELCw" client="_DOnIgEiZEfG-jIrdsZccHQ" supplier="_R0zV0EiZEfGjyOPQTQELCw" contract="_R0zV0EiZEfGjyOPQTQELCw"/>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Interface" xmi:id="_R0zV0EiZEfGjyOPQTQELCw" name="MataKuliah"/>
+        <packagedElement xsi:type="uml:Interface" xmi:id="_VtmzYEiZEfGjyOPQTQELCw" name="GrupMataKuliah"/>
+        <packagedElement xsi:type="uml:Class" xmi:id="_X8jXMEiZEfGjyOPQTQELCw" name="GrupMataKuliahImpl">
+          <ownedAttribute xmi:id="_Zilg4EiZEfGjyOPQTQELCw" name="id" visibility="protected" type="_uAxOkEiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_Zilg4UiZEfGjyOPQTQELCw" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_Zilg4kiZEfGjyOPQTQELCw" value="1"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:id="_Zx8LgEiZEfGjyOPQTQELCw" name="kode" visibility="protected" type="_wWNb8EiUEfG-jIrdsZccHQ">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_Zx8LgUiZEfGjyOPQTQELCw" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_Zx8LgkiZEfGjyOPQTQELCw" value="1"/>
+          </ownedAttribute>
+          <interfaceRealization xmi:id="_c7NCgEiZEfGjyOPQTQELCw" client="_X8jXMEiZEfGjyOPQTQELCw" supplier="_VtmzYEiZEfGjyOPQTQELCw" contract="_VtmzYEiZEfGjyOPQTQELCw"/>
+        </packagedElement>
+        <packagedElement xsi:type="uml:Association" xmi:id="_e24sEEiZEfGjyOPQTQELCw" memberEnd="_e27vYEiZEfGjyOPQTQELCw _e28WckiZEfGjyOPQTQELCw">
+          <ownedEnd xmi:id="_e28WckiZEfGjyOPQTQELCw" name="matakuliahimpl" type="_DOnIgEiZEfG-jIrdsZccHQ" association="_e24sEEiZEfGjyOPQTQELCw">
+            <lowerValue xsi:type="uml:LiteralInteger" xmi:id="_e28Wc0iZEfGjyOPQTQELCw" value="1"/>
+            <upperValue xsi:type="uml:LiteralUnlimitedNatural" xmi:id="_e28WdEiZEfGjyOPQTQELCw" value="1"/>
+          </ownedEnd>
+        </packagedElement>
+        <profileApplication xmi:id="_yCWQ0EiYEfG-jIrdsZccHQ">
+          <eAnnotations xmi:id="_yCWQ0UiYEfG-jIrdsZccHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
+            <references href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XJZvsJOyEfCDfaGUJJSFbQ"/>
+          </eAnnotations>
+          <appliedProfile href="pathmap://model/uml-vm-profile/uml-vm-profile.profile.uml#_XI61gJkHEeyPP7xacetQkQ"/>
+        </profileApplication>
+      </packagedElement>
+    </packagedElement>
+  </uml:Model>
+  <umlvmprofile:module xmi:id="_GmQhIEiWEfG-jIrdsZccHQ" base_Package="_yyvv0EiUEfG-jIrdsZccHQ"/>
+  <umlvmprofile:module xmi:id="_6KbAoEiXEfG-jIrdsZccHQ" base_Package="_5soRYEiXEfG-jIrdsZccHQ"/>
+  <umlvmprofile:delta xmi:id="_YQKFIUiYEfG-jIrdsZccHQ" base_Package="_XvrOQEiYEfG-jIrdsZccHQ"/>
+  <umlvmprofile:modifies xmi:id="_meE8YEiYEfG-jIrdsZccHQ" base_Operation="_kqDaAEiYEfG-jIrdsZccHQ"/>
+  <umlvmprofile:modifiedClass xmi:id="_rBk8wEiYEfG-jIrdsZccHQ" base_Class="_fop8sEiYEfG-jIrdsZccHQ"/>
+  <umlvmprofile:modifies xmi:id="_t0UKIEiYEfG-jIrdsZccHQ" base_Association="_oOZDcEiYEfG-jIrdsZccHQ"/>
+  <umlvmprofile:uses xmi:id="_usM0YEiYEfG-jIrdsZccHQ" base_Dependency="_savvIEiYEfG-jIrdsZccHQ"/>
+  <umlvmprofile:module xmi:id="_yCW34EiYEfG-jIrdsZccHQ" base_Package="_wRQtsEiYEfG-jIrdsZccHQ"/>
+</xmi:XMI>
